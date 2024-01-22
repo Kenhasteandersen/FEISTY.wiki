@@ -1,5 +1,8 @@
 Papers developing FEISTY:
 
+* R. Denechere, P.D. van Denderen, and K.H. Andersen (2023) The role of squid for food web structure
+and community-level metabolism. BioRxiv, doi.org/10.1101/2023.07.14.549083
+
 * D.v. Denderen, C.M. Petrik, C.A. Stock and K.H. Andersen (2021) Emergent global biogeography of marine fish food webs, [Global Ecology and Biogeography](http://doi.org/10.1111/geb.13348) 30(9): 1822-1834.
 
 * C. Petrik, K.H. Andersen, J. Watson, D.v. Denderen, C. Stock (2019): Bottom-up drivers of global patterns of demersal, forage, and pelagic fishes. [Progress in Oceanography](https://doi.org/10.1016/j.pocean.2019.102124) 176, 102124. doi 10.1016/j.pocean.2019.102124.
