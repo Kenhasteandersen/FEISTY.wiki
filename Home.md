@@ -9,8 +9,20 @@ and community-level metabolism. BioRxiv, doi.org/10.1101/2023.07.14.549083
 
 Papers using FEISTY:
 
+* Mason, J., Bryndum-Buchholtz, A., Palacios-Abrantes, J. Badhe, R., Morgante, I.,  Bianchi, D., Blanchard, J.L., Everett, J.D., Harrison, C.S., Heneghan, R., Novaglio, C., and Petrik, C.M.  (submitted) Key uncertainties and modeling needs for managing living marine resources in the future Arctic. Earth's Future.
+
 * Wu and Zhang (2023): Toward a Global Model of Methylmercury Biomagnification in Marine Food Webs: Trophic Dynamics and Implications for Human Exposure. Biogeochemical cycling https://doi-org.proxy.findit.cvt.dk/10.1021/acs.est.3c01299.
 
+* Guibourd de Luzinais, V., du Pontavice, H., Reygondeau, G. Barrier, B., Blanchard, J.L., Bornarel, V., Büchner, M., Cheung, W.W.L., Eddy, T.D., Everett, J., Guiet, J., Harrison, C., Maury, O., Novaglio, C.,  Petrik, C.M., Steenbeek, J., Tittensor, D., Gascuel, D. 2023. Trophic amplification: A model intercomparison of climate driven changes in marine food webs. PLOS one, 18, e0287570. doi:10.1371/journal.pone.0287570
+
+* Bryndum-Buchholz, A., Blanchard, J.L., Coll, M., Du Pontavice, H., Everett, J.D., Guiet, J. Heneghan, R.F., Novaglio, C., Palacios-Abrantes, J., Petrik, C.M., Tittensor, D.P., Lotze, H.K. 2023. Future-proofing marine conservation planning in the Northwest Atlantic Ocean. FACETS 8, 1-16. doi:10.1139/facets-2023-002
+
 * J. Pinti, Timothy. DeVries,  T. Norin,  C. Serra-Pompei, R. Proud, D.A. Siegel, T. Kiørboe,  C.M. Petrik,  K. H. Andersen,  A.S. Brierley,  A.W. Visser (2023): The global importance of metazoans to the biological carbon pump. [Biogeosciences](https://bg.copernicus.org/articles/20/997/2023/bg-20-997-2023.html) 20(5) 997–1009. [BioRxiv](https://www.biorxiv.org/content/10.1101/2021.03.22.436489v3).
+
+Cinner, J.E., Thiault, L., Caldwell, I., Ben, J., Blanchard, J.L., Coll, M., Diedrich, A., Eddy, T.D., Everett, J.D., Folberth, C., Gascuel, D., Guiet, J., Gurney, G.G., Heneghan, R., J\"{a}germeyr, J., Jiddawi, N., Lahari, R., Kuange, J., Liu, W., M\"{u}ller, C., Novaglio, C., Palacios-Abrantes, J., Petrik, C.M., Rabearisoa, A., Steenbeek, J., Tittensor, D.P., Wamukota, A., Pollnac, R. (2022). The potential impacts of climate change on agriculture and fisheries production in 72 tropical coastal communities. Nature Communications, 13, 11. doi:10.1038/s41467-022-30991-4
+
+* Tittensor, D.P., Novaglio, C., Harrison, C.S., Heneghan, R.F., Barrier, N., Bianchi, D., Bopp, L., Bryndum-Buchholz, A., Britten, G.L.,  Büchner, M., Cheung, W.W.L., Christensen, V., Coll, M., Dunne, J.P., Eddy, T.D, Everett, J.D, Fernandes-Salvador, J.A, Fulton, E.A,  Galbraith, E.D, Gascuel, D., Guiet, J., John, J.G., Link, J.S, Lotze, H.K., Maury, O., Ortega-Cisneros, K., Palacios-Abrantes, J., Petrik, C.M., du Pontavice, H., Rault, J., Richardson, A.J., Shannon, L., Shin, Y.-J., Steenbeek, J., Stock, C.A., Blanchard, J. (2021) Next-generation ensemble projections reveal higher climate risks for marine ecosystems. Nature Climate Change. doi:10.1038/s41558-021-01173-9
+
+* Heneghan, R.F., Galbraith, E., Blanchard, J.L, Harrison, C., Barrier, N., Bulman, C., Cheung, W., Coll, M., Eddy, T.D, Erauskin-Extramiana, M., Everett, J.D., Fernandes-Salvador, J.A., Gascuel, D., Guiet, J., Maury, O., Palacios-Abrantes, J., Petrik, C.M., du Pontavice, H., Richardson, A.J., Steenbeek, J., Tai, T.C., Volkholz, J., Woodworth-Jefcoats, P.A., Tittensor, D.P. (2021). Disentangling diverse responses to climate change among global marine ecosystem models. Progress in Oceanography 198. doi:10.1016/j.pocean.2021.102659
 
 * C.M. Petrik, C.A. Stock, K.H. Andersen, P. D. van Denderen, J.R. Watson (2020): [Large pelagic fish are most sensitive to climate change despite pelagification of ocean food webs](https://www.frontiersin.org/articles/10.3389/fmars.2020.588482/abstract). Frontiers in Marine Science 7: 588482.
