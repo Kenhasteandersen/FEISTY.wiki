@@ -1,11 +1,13 @@
 Papers developing FEISTY:
 
-* R. Denechere, P.D. van Denderen, and K.H. Andersen (2023) The role of squid for food web structure
+* _The FEISTY R and Fortran library:_ Yixin Zhao, P. Daniël van Denderen, Rémy Denéchère, Jonathan E. Falciani, Nis S. Jacobsen, Themistoklis Konstantinopoulos, Daniel Ottmann, Colleen M.Petrik, Karline Soetaert, Charles A. Stock, and Ken H. Andersen: FEISTY Fortran library and R package to integrate fish and fisheries with biogeochemical models. [Methods in Ecology and Evolution](http://doi.org/10.1111/2041-210X.14465).
+
+* _The squid version of FEISTY:_ R. Denechere, P.D. van Denderen, and K.H. Andersen (2023) The role of squid for food web structure
 and community-level metabolism. BioRxiv, doi.org/10.1101/2023.07.14.549083
 
-* D.v. Denderen, C.M. Petrik, C.A. Stock and K.H. Andersen (2021) Emergent global biogeography of marine fish food webs, [Global Ecology and Biogeography](http://doi.org/10.1111/geb.13348) 30(9): 1822-1834.
+* _The "vertical" version of FEISTY with mesh-pelagic fish:_ D.v. Denderen, C.M. Petrik, C.A. Stock and K.H. Andersen (2021) Emergent global biogeography of marine fish food webs, [Global Ecology and Biogeography](http://doi.org/10.1111/geb.13348) 30(9): 1822-1834.
 
-* C. Petrik, K.H. Andersen, J. Watson, D.v. Denderen, C. Stock (2019): Bottom-up drivers of global patterns of demersal, forage, and pelagic fishes. [Progress in Oceanography](https://doi.org/10.1016/j.pocean.2019.102124) 176, 102124. doi 10.1016/j.pocean.2019.102124.
+* _The first version of FEISTY:_ C. Petrik, K.H. Andersen, J. Watson, D.v. Denderen, C. Stock (2019): Bottom-up drivers of global patterns of demersal, forage, and pelagic fishes. [Progress in Oceanography](https://doi.org/10.1016/j.pocean.2019.102124) 176, 102124. doi 10.1016/j.pocean.2019.102124.
 
 Papers using FEISTY:
 
