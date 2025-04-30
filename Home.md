@@ -2,8 +2,7 @@ Papers developing FEISTY:
 
 * _The FEISTY R and Fortran library:_ Yixin Zhao, P. Daniël van Denderen, Rémy Denéchère, Jonathan E. Falciani, Nis S. Jacobsen, Themistoklis Konstantinopoulos, Daniel Ottmann, Colleen M.Petrik, Karline Soetaert, Charles A. Stock, and Ken H. Andersen: FEISTY Fortran library and R package to integrate fish and fisheries with biogeochemical models. [Methods in Ecology and Evolution](http://doi.org/10.1111/2041-210X.14465).
 
-* _The squid version of FEISTY:_ R. Denechere, P.D. van Denderen, and K.H. Andersen (2023) The role of squid for food web structure
-and community-level metabolism. BioRxiv, doi.org/10.1101/2023.07.14.549083
+* _The squid version of FEISTY:_ R. Denechere, P.D. van Denderen, and K.H. Andersen (2023) [The role of squid for food web structure and community-level metabolism](https://www.sciencedirect.com/science/article/pii/S0304380024001170). Ecological Modelling 493 (2024): 110729.
 
 * _The "vertical" version of FEISTY with mesh-pelagic fish:_ D.v. Denderen, C.M. Petrik, C.A. Stock and K.H. Andersen (2021) Emergent global biogeography of marine fish food webs, [Global Ecology and Biogeography](http://doi.org/10.1111/geb.13348) 30(9): 1822-1834.
 
