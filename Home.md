@@ -11,7 +11,7 @@ and community-level metabolism. BioRxiv, doi.org/10.1101/2023.07.14.549083
 
 Papers using FEISTY:
 
-* Mason, J., Bryndum-Buchholtz, A., Palacios-Abrantes, J. Badhe, R., Morgante, I.,  Bianchi, D., Blanchard, J.L., Everett, J.D., Harrison, C.S., Heneghan, R., Novaglio, C., and Petrik, C.M.  (submitted) Key uncertainties and modeling needs for managing living marine resources in the future Arctic. Earth's Future.
+* Mason, J., Bryndum-Buchholtz, A., Palacios-Abrantes, J. Badhe, R., Morgante, I.,  Bianchi, D., Blanchard, J.L., Everett, J.D., Harrison, C.S., Heneghan, R., Novaglio, C., and Petrik, C.M.  (2024) Key uncertainties and modeling needs for managing living marine resources in the future Arctic. Earth's Future 12.8 (2024): e2023EF004393.
 
 * Wu and Zhang (2023): Toward a Global Model of Methylmercury Biomagnification in Marine Food Webs: Trophic Dynamics and Implications for Human Exposure. Biogeochemical cycling https://doi-org.proxy.findit.cvt.dk/10.1021/acs.est.3c01299.
 
