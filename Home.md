@@ -22,8 +22,6 @@ Papers using FEISTY:
 
 * Guibourd de Luzinais, V., du Pontavice, H., Reygondeau, G. Barrier, B., Blanchard, J.L., Bornarel, V., Büchner, M., Cheung, W.W.L., Eddy, T.D., Everett, J., Guiet, J., Harrison, C., Maury, O., Novaglio, C.,  Petrik, C.M., Steenbeek, J., Tittensor, D., Gascuel, D. (2023). Trophic amplification: A model intercomparison of climate driven changes in marine food webs. PLOS one, 18, e0287570. doi:10.1371/journal.pone.0287570
 
-* Bryndum-Buchholz, A., Blanchard, J.L., Coll, M., Du Pontavice, H., Everett, J.D., Guiet, J. Heneghan, R.F., Novaglio, C., Palacios-Abrantes, J., Petrik, C.M., Tittensor, D.P., Lotze, H.K. 2023. Future-proofing marine conservation planning in the Northwest Atlantic Ocean. FACETS 8, 1-16. doi:10.1139/facets-2023-002
-
 * J. Pinti, Timothy. DeVries,  T. Norin,  C. Serra-Pompei, R. Proud, D.A. Siegel, T. Kiørboe,  C.M. Petrik,  K. H. Andersen,  A.S. Brierley,  A.W. Visser (2023): The global importance of metazoans to the biological carbon pump. [Biogeosciences](https://bg.copernicus.org/articles/20/997/2023/bg-20-997-2023.html) 20(5) 997–1009. [BioRxiv](https://www.biorxiv.org/content/10.1101/2021.03.22.436489v3).
 
 * Cinner, J.E., Thiault, L., Caldwell, I., Ben, J., Blanchard, J.L., Coll, M., Diedrich, A., Eddy, T.D., Everett, J.D., Folberth, C., Gascuel, D., Guiet, J., Gurney, G.G., Heneghan, R., Jägermeyr, J., Jiddawi, N., Lahari, R., Kuange, J., Liu, W., Müller, C., Novaglio, C., Palacios-Abrantes, J., Petrik, C.M., Rabearisoa, A., Steenbeek, J., Tittensor, D.P., Wamukota, A., Pollnac, R. (2022). The potential impacts of climate change on agriculture and fisheries production in 72 tropical coastal communities. Nature Communications, 13, 11. doi:10.1038/s41467-022-30991-4
