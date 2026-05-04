@@ -12,7 +12,11 @@ Papers using FEISTY:
 
 * D. Ottmann, K.H. Andersen, Y. Zhao, C.M. Petrik, C.A. Stock, C. Trueman, and P.D.v. Denderen (2026): Active Transport of Carbon to Demersal Fish Communities in Shelf‐Slope‐Abyssal Systems of the North Atlantic Ocean. [Global Biogeochemical Cycles](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025GB008861) 40(2) e2025GB008861.
 
+* Krumhardt, Kristen M., et al. "From nutrients to fish: Impacts of mesoscale processes in a global CESM-FEISTY eddying ocean model framework." [Progress in Oceanography 227 (2024): 103314](https://www.sciencedirect.com/science/article/pii/S0079661124001204).
+
 * Mason, J., Bryndum-Buchholtz, A., Palacios-Abrantes, J. Badhe, R., Morgante, I.,  Bianchi, D., Blanchard, J.L., Everett, J.D., Harrison, C.S., Heneghan, R., Novaglio, C., and Petrik, C.M.  (2024) [Key uncertainties and modeling needs for managing living marine resources in the future Arctic](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2023EF004393). Earth's Future 12.8 (2024): e2023EF004393.
+
+* Bryndum-Buchholz, Andrea, et al. "Applying ensemble ecosystem model projections to future-proof marine conservation planning in the Northwest Atlantic Ocean." [Facets 8 (2023): 1-16](https://www.facetsjournal.com/doi/full/10.1139/facets-2023-0024).
 
 * Wu and Zhang (2023): Toward a Global Model of Methylmercury Biomagnification in Marine Food Webs: Trophic Dynamics and Implications for Human Exposure. Biogeochemical cycling https://doi-org.proxy.findit.cvt.dk/10.1021/acs.est.3c01299.
 
